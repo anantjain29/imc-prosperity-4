@@ -1,0 +1,19 @@
+# Everything in this repo runs on the Python standard library (3.9+); there is
+# nothing to install. This file only configures optional developer tools.
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["datamodel", "backtester", "tuning", "directed_tuner", "monte_carlo_tuner"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.pyright]
+# Lets editors resolve `from datamodel import ...` in the traders.
+extraPaths = ["tools"]

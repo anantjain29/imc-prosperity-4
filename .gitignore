@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Tuner output (results tables and --materialize-best traders)
+*tuner_results.csv
+*_best.py
+
+# OS
+.DS_Store
